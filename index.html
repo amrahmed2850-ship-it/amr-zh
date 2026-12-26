@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>عمرو رخا | زهقت؟ غيّر</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23d9301f'/><path d='M8 13h13l-4-4M24 19H11l4 4' fill='none' stroke='white' stroke-width='3'/></svg>">
+<link rel="preload" href="fonts/Alexandria.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-w="model">
+<header>
+  <h1>عمرو رخا</h1>
+  <div><button type="button" id="snd" aria-pressed="true">الصوت شغال</button><a class="want" href="https://wa.me/201004878080" target="_blank" rel="noopener">عايز إعلان</a></div>
+</header>
+<main>
+<div id="stage">
+  <section class="w on" id="model" aria-label="عالم الموديل">
+    <p class="giant" aria-hidden="true">عمرو</p>
+    <img class="me" src="m/suit.webp" alt="عمرو رخا بالبدلة وبيشاور للكاميرا" width="940" height="815">
+    <div class="right"><h2>وش يبيع أي حاجة</h2><p>موديل إعلانات وصانع محتوى UGC</p></div>
+    <div class="left"><h3>في العدد ده</h3>
+      <button type="button" data-v="ads/macwood.mp4">Mac Wood<small>أثاث مكتبي</small></button>
+      <button type="button" data-v="ads/vetra.mp4">VETRA<small>أدوية بيطرية</small></button>
+      <button type="button" data-v="ads/elsaad.mp4">EL SAAD<small>أرفف وتخزين</small></button></div>
+  </section>
+
+  <section class="w" id="gamer" aria-label="عالم الجيمر" inert>
+    <div class="info"><h2>اختار شخصيتك</h2><p>لعبت League of Legends وLost Ark، وساعات كنت بكسب منها. دلوقتي بلعبها على إعلانات.</p>
+      <div class="roster" role="group" aria-label="الشخصيات">
+        <button type="button" data-c="suit" aria-pressed="true"><img src="m/p-suit.webp" alt=""><span>المدير</span></button>
+        <button type="button" data-c="pink" aria-pressed="false"><img src="m/p-pink.webp" alt=""><span>الخبير</span></button>
+        <button type="button" data-c="blue" aria-pressed="false"><img src="m/p-blue.webp" alt=""><span>المتحدث</span></button>
+        <button type="button" data-c="olive" aria-pressed="false"><img src="m/p-olive.webp" alt=""><span>ابن السوق</span></button>
+      </div></div>
+    <div class="hero"><div class="cut"><video muted loop playsinline preload="none" poster="m/p-suit.webp" src="m/suit.mp4"></video><b class="fx" aria-hidden="true"></b></div><p id="cname">المدير</p></div>
+    <div class="skills"><h3>القدرات</h3><div class="keys">
+        <button type="button" data-k="KeyQ" data-t="بكتب الجملة اللي توقّف اللي بيقلّب." data-fx="استنى!"><kbd>Q</kbd><span>سكريبت</span></button>
+        <button type="button" data-k="KeyW" data-t="بلبس الشخصية اللي عميلك يصدّقها." data-fx="swap"><kbd>W</kbd><span>تمثيل</span></button>
+        <button type="button" data-k="KeyE" data-t="بعمل بالـ AI المشهد اللي صعب يتصوّر." data-fx="ai"><kbd>E</kbd><span>ذكاء اصطناعي</span></button>
+        <button type="button" data-k="KeyR" data-t="بودّي العميل لصفحة جاهزة تستقبل طلبه." data-fx="اتباعت!"><kbd>R</kbd><span>القفلة</span></button>
+      </div><p id="desc" role="status">جرّب قدرة من الأربعة</p>
+      <p class="passive"><b>قدرة دايمة:</b> بيزهق بسرعة، وكل ما يزهق بيتعلم حاجة جديدة.</p></div>
+  </section>
+
+  <section class="w" id="ai" aria-label="عالم الذكاء الاصطناعي" inert>
+    <div class="say"><h2>إعلان بيتبني قدامك</h2>
+      <div class="pick" role="group" aria-label="اختار إعلان"><button type="button" data-ad="burger" aria-pressed="true">برجر</button><button type="button" data-ad="flow" aria-pressed="false">مج قهوة</button></div>
+      <p class="idea"><b>الفكرة</b><span id="idea"></span></p>
+      <button type="button" class="full" id="full">شوفه كامل بالصوت</button></div>
+    <div class="bench"><div class="view"><video muted loop playsinline preload="none"></video></div><div class="shots" aria-hidden="true"></div></div>
+  </section>
+
+  <section class="w" id="sales" aria-label="عالم المبيعات" inert>
+    <div class="call"><video muted loop playsinline preload="none" poster="m/p-pink.webp" src="m/pink.mp4"></video><p><b>عمرو رخا</b><span id="clock">00:00</span></p></div>
+    <div class="talk"><h2>جرّب تقول لي لأ</h2><p class="who">تيم ليدر مبيعات في وجهتك التسويقية، وقدت فريق أكتر من 40 شخص في Plan B.</p>
+      <p id="reply" role="status">اختار اعتراض، وأنا أرد.</p>
+      <div class="nos"><button type="button">غالي عليّا</button><button type="button">هفكر وأرد عليك</button><button type="button">جرّبت قبل كده ومنفعش</button><button type="button">مش محتاج إعلانات</button></div>
+      <div class="meter"><span>اقتناعك</span><i><b></b></i></div></div>
+  </section>
+
+  <section class="w" id="coach" aria-label="عالم المدرب" inert>
+    <h2>وقّفها على 10 ثواني بالظبط</h2>
+    <p id="time" dir="ltr">0.00</p>
+    <p id="say" role="status">الأرقام هتختفي بعد 3 ثواني. عِد في دماغك.</p>
+    <button type="button" id="tap">ابدأ</button>
+    <p class="who">بكالوريوس تربية رياضية، ومدرب سباحة 4 سنين.</p>
+  </section>
+
+  <section class="w" id="learn" aria-label="عالم لسه بتعلّمه" inert>
+    <div class="ask"><h2>اتعلمت كل دول، ولسه</h2><p>بعرف عن كل حاجة حاجة. وبعدين بعرف عن الحاجة دي كل حاجة.</p>
+      <form id="dare"><label for="what">تتحداني أتعلم إيه بعد كده؟</label><div><input id="what" required maxlength="80" autocomplete="off" placeholder="مثلًا: مونتاج، نجارة، صيني"><button>اتحداني على واتساب</button></div></form></div>
+    <div class="pile" aria-hidden="true"></div>
+  </section>
+
+  <button type="button" id="bored"><span>زهقت؟ غيّر</span></button>
+</div>
+
+<section id="offer">
+  <h2>كل الجنان ده بيطلّع لك إعلان واحد مظبوط</h2>
+  <ul><li><b>بفكّر فيه وبكتبه</b>خلفيتي مبيعات، فبعرف العميل بيسأل إيه قبل ما يشتري.</li><li><b>بقدّمه بنفسي</b>قدام الكاميرا، بالشخصية اللي تناسب منتجك.</li><li><b>بعمل له مشاهد AI</b>لما الفكرة أكبر من التصوير العادي.</li><li><b>ببني صفحته</b>اللي يشوف الإعلان يلاقي مكان يطلب منه.</li></ul>
+  <a class="want" href="https://wa.me/201004878080" target="_blank" rel="noopener">عايز إعلان</a>
+  <p class="more"><a href="https://amrahmed2850-ship-it.github.io/amr-rokha/" target="_blank" rel="noopener">معرض شغلي</a><a href="https://www.linkedin.com/in/amr-rakha-20a349263/" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:amrahmed2850@gmail.com">إيميل</a></p>
+</section>
+</main>
+<dialog id="player" aria-label="مشغّل الفيديو"><form method="dialog"><button>اقفل</button></form><video controls playsinline></video></dialog>
+<script src="app.js"></script>
+</body>
+</html>
